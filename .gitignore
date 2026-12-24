@@ -138,3 +138,8 @@ artifact
 
 #local fine
 test.ipynb
+
+# Reporting artifacts (keep SQL suite & segment KPI export tracked)
+reporting/segments.db
+reporting/segments.db-journal
+reporting/exports/customer_segments_full.csv

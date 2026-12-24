@@ -1,0 +1,4 @@
+cluster_id,persona_name,customer_count,pct_customer_share,total_revenue,pct_revenue_share,avg_total_spending,top_decile_min_spend,top_decile_avg_spend,avg_income,avg_age,avg_children,pct_parents,avg_recency_days,avg_tenure_days,avg_wine_spend,avg_meat_spend,avg_total_purchases,avg_web_purchases,avg_catalog_purchases,avg_store_purchases,avg_discount_purchases,avg_web_visits_month,pct_promo_responders,centroid_pca1,centroid_pca2
+0,Affluent Top Spenders,588,26.25,784005.88,57.78,1333.34,1947.0,2138.61,74669.55,53.6,0.15,14.8,49.1,3388.0,589.84,379.6,19.25,5.06,5.84,8.35,1.15,2.76,41.5,3.626,-1.033
+1,Deal-Seeking Family Shoppers,715,31.92,502144.0,37.01,702.3,1217.0,1502.72,56641.98,56.5,1.23,95.9,49.9,3467.0,418.9,137.97,16.46,6.2,2.97,7.3,3.83,5.89,20.14,0.79,1.538
+2,Budget-Conscious Browsers,937,41.83,70796.0,5.22,75.56,162.0,207.72,33911.26,50.3,1.24,88.5,48.5,3359.0,32.44,17.18,5.33,1.86,0.43,3.03,1.91,6.49,8.0,-2.879,-0.525
